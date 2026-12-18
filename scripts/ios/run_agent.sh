@@ -25,6 +25,12 @@ if [ -n "${COLOR_FILTER:-}" ]; then
   A11Y="$A11Y, color filter $COLOR_FILTER (your screenshots show the colors as a person with $COLOR_FILTER sees them: report what can only be told apart by color, not the changed colors themselves)"
 fi
 xcrun simctl location "$UDID" set "$GEO" 2>/dev/null || true
+# A fixed, tidy status bar (9:41, full battery and signal), as in Apple's own screenshots
+xcrun simctl status_bar "$UDID" override --time "9:41" --dataNetwork wifi --wifiMode active \
+  --wifiBars 3 --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100 \
+  2>/dev/null || echo "Could not set the status bar: persona runs with the live one"
+# The store persona keeps full-resolution captures for the App Store (screen.py)
+if [ "$PERSONA" = store ]; then export FULL_SHOTS=1; fi
 APP=$(find app -maxdepth 2 -name '*.app' -type d | head -1)
 xcrun simctl install "$UDID" "$APP" || { echo "install failed"; exit 1; }
 # The bundle id inside the app wins: it often differs from the Android package
