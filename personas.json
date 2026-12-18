@@ -694,5 +694,39 @@
       "text_size": "extra-large",
       "theme": "light"
     }
+  },
+  {
+    "id": "shay",
+    "platform": "ios",
+    "profile": "PA student, 31, low vision, uses the largest accessibility text size every day, light mode.",
+    "goal": "Open every sheet the app has and check each one at your text size: the Sign in sheet (Rooms tab, or You › Account), Report a Question (from inside a quiz), Share a study set to a room (Library › a study set), Challenge a Classmate and Start a Live Game (Sample room), Join a Room and Create a Room (Rooms tab), Invite (Sample room), a Help page (any small help link), Where This Came From (the source link under a quiz explanation) and Edit a Line (Check the Reading). On each sheet: Cancel or Close sits at the top and overlaps nothing; the title starts just under the grab handle with no large empty gap; the sheet scrolls to its very end; every button at the bottom (Send, Continue, Sign in with Apple and so on) is fully visible and tappable, with no text covering it. In Report a Question, send a report and check the confirmation page reads whole. Close each sheet with Cancel, not by dragging, and say whether Cancel worked.",
+    "locale": "en-US",
+    "geo": [
+      41.2565,
+      -95.9345
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "remy",
+    "platform": "ios",
+    "profile": "NP student, 26, default text size, dark mode, quick and tidy.",
+    "goal": "Open every sheet the app has and check each one: the Sign in sheet (Rooms tab, or You › Account), Report a Question (from inside a quiz), Share a study set to a room (Library › a study set), Challenge a Classmate and Start a Live Game (Sample room), Join a Room and Create a Room (Rooms tab), Invite (Sample room), a Help page (any small help link), Where This Came From (the source link under a quiz explanation) and Edit a Line (Check the Reading). On each sheet: Cancel or Close sits at the top and overlaps nothing; the title starts just under the grab handle with no large empty gap; nothing is drawn over anything else; the buttons at the bottom are fully visible. In Report a Question, send a report and read the confirmation. Close each sheet with Cancel and say whether it worked, then reopen one and close it by dragging it down.",
+    "locale": "en-US",
+    "geo": [
+      39.7684,
+      -86.1581
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "dark"
+    }
   }
 ]
