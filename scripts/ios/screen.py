@@ -4,7 +4,7 @@ The PNG is resized to the screen size in POINTS, so a position read on the
 image goes straight to `bash scripts/ios/gesture.sh tap X Y`. Also warns
 when the app is no longer running or a crash report just appeared, and prints an
 accessibility check (controls with no name, touch targets under 44 pt)."""
-import json, os, subprocess, sys, time
+import json, os, shutil, subprocess, sys, time
 from pathlib import Path
 from PIL import Image
 
@@ -56,6 +56,11 @@ else:
 scale = img.size[0] / wpt
 hpt = img.size[1] / scale
 img.resize((round(img.size[0] / scale), round(hpt))).save(out / f"{nn}.png")
+# Store screenshots: a persona run with FULL_SHOTS=1 keeps every capture at the device's
+# full resolution too (no colour filter), in <dir>/full/, beside the point-sized copy.
+if os.environ.get("FULL_SHOTS") == "1":
+    (out / "full").mkdir(exist_ok=True)
+    shutil.copyfile(raw, out / "full" / f"{nn}.png")
 raw.unlink()
 print(f"screenshot: {out}/{nn}.png ({wpt}x{round(hpt)} points; positions on the image = positions to tap)")
 seen = set()
