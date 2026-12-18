@@ -575,5 +575,124 @@
       "text_size": "large",
       "theme": "light"
     }
+  },
+  {
+    "id": "rio",
+    "platform": "ios",
+    "profile": "PA student, 23, on the newest iPhone and the newest iOS, default text size, light mode.",
+    "goal": "Visit every tab (Desk, Library, Rooms, You) and every screen you can open from them, including a study set and the Sample room. On each, scroll to the very end: the last line, card or button must sit fully above the floating tab bar, readable and tappable.",
+    "locale": "en-US",
+    "geo": [
+      32.7157,
+      -117.1611
+    ],
+    "device": {
+      "simulator": "iPhone 17 Pro",
+      "ios": 26,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ivy",
+    "platform": "ios",
+    "profile": "NP student, 38, larger accessibility text, dark mode, the newest iOS.",
+    "goal": "Make a study set from the sample page, finish one flashcard session and one quiz. Every sentence and button must stay readable and reachable, including the end of each tab under the glass tab bar.",
+    "locale": "en-US",
+    "geo": [
+      45.5152,
+      -122.6784
+    ],
+    "device": {
+      "simulator": "iPhone 17",
+      "ios": 26,
+      "text_size": "accessibility-large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "kai",
+    "platform": "ios",
+    "profile": "PA student, 29, organised, keeps a tidy library and wants to manage every study set.",
+    "goal": "Make a study set from the sample page, then look after it from the Library: open the set, check its counts, study it from there, report a question that looks wrong from inside the quiz, share the set to a room, then delete it and check it is gone from both the Desk and the Library.",
+    "locale": "en-US",
+    "geo": [
+      44.9778,
+      -93.265
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "noor",
+    "platform": "ios",
+    "profile": "NP student, 28, competitive, plays every game a study app offers, dark mode.",
+    "goal": "In the Sample room, play everything the room offers: today's quiz or round, a challenge to a classmate, a live game if there is one. Then read the standings, the season recap and the members list, and check the points agree from screen to screen.",
+    "locale": "en-US",
+    "geo": [
+      29.7604,
+      -95.3698
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "tess",
+    "platform": "ios",
+    "profile": "PA student, 33, wants to know exactly how she is doing and what the numbers mean.",
+    "goal": "Make a study set from the sample page and study it until something shows as a weak spot; practise that weak spot. Then find out how mastery, streaks and stamps work: open every explanation or help the app offers, and check that the numbers agree between the Desk, the study set and the You tab.",
+    "locale": "en-US",
+    "geo": [
+      39.9526,
+      -75.1652
+    ],
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "omar",
+    "platform": "ios",
+    "profile": "NP student, 26, studies on the bus and is interrupted all the time, small older iPhone.",
+    "goal": "Start each thing and leave it half way, using `relaunch`: reading the sample page, checking the reading, a flashcard session and a quiz. After each relaunch, check whether the app picks up where it stopped, and that nothing is lost, doubled or counted twice.",
+    "locale": "en-US",
+    "geo": [
+      42.3314,
+      -83.0458
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "eli",
+    "platform": "ios",
+    "profile": "PA student, 21, never reads instructions and taps the first button he sees, slightly larger text.",
+    "goal": "Get from first launch to studying flashcards as fast as possible. Report every screen where it is not obvious what to do next, every dead end, and every button whose name doesn't say what it does.",
+    "locale": "en-US",
+    "geo": [
+      33.4484,
+      -112.074
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
   }
 ]
