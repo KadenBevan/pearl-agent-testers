@@ -24,6 +24,13 @@ Things that are not bugs of the app on this Simulator:
 - `bash scripts/ios/gesture.sh tap X Y | scroll down | back | dismiss-sheet | enter | relaunch`
 - Type: `python3 scripts/ios/type.py "text"` (tap the field first). It pastes: if iOS asks to
   paste from "CoreSimulatorBridge", tap Allow Paste. That alert comes from the tool, not the app.
+- If a gesture prints "The input was refused. No input was sent.", the tool has already tried
+  it four times. Take a screenshot, wait with `sleep 5`, and try once more. It is the
+  simulator's input tool, not the app: if it keeps refusing, note it once as a test
+  limitation and carry on with what still works (`relaunch`, screenshots).
+- To scroll a list that sits between other blocks (for example a transcript above a docked
+  card), swipe inside that list: `gesture.sh swipe X Y1 X Y2` with both points in the list.
+  `scroll down` swipes in the middle of the screen, which may land on something else.
 
 ## Rules
 - Take a screenshot after EVERY action and look at it before the next one. Number them in order.
@@ -48,10 +55,44 @@ Things that are not bugs of the app on this Simulator:
 4. Layout on THIS device: cut text, buttons hidden by the keyboard, notch or home bar,
    large text sizes, dark mode contrast.
 5. Studying: flip and swipe flashcards, answer quiz questions, look at the results screen.
+   Leave a quiz half way (close it, or `relaunch`), then open the same quiz again: report
+   whether it picks up where you left off, and whether any question comes back twice.
 6. Error and empty states: no network answer, empty lists, wrong input.
 7. Accessibility: when `screen.py` ends with an `accessibility check` line (controls with no
    name, touch targets under 44 pt), look at those controls on the screenshot. Report
    each kind once, with the screens where you saw it: minor, unless it stops a task.
+   The app widens many tap areas beyond what is drawn (a 40 pt button takes taps across
+   44 pt), so a size from that line alone is not a finding: report a touch target only when
+   a tap near its visible edge misses.
+8. At the largest text sizes on a small phone the main buttons of a page may sit at the end
+   of the page instead of in a bar at the bottom. Check that every sentence can be read in
+   full and every button can be reached by scrolling.
+9. The status bar: scroll each tab page and check that nothing reads through the clock,
+   battery or tab bar.
+
+## If you are the `store` persona
+You are not testing in this run: you take Pearl's App Store screenshots on an iPhone 16 Pro
+Max in light mode. Every `screen.py` call also keeps a full-resolution copy, so all you do
+is reach each screen and call `screen.py` when it looks its best: no keyboard, no alert or
+banner, nothing half-way through an animation (`sleep 2` first). If one is not right,
+take it again under the next number. The six screens, in this order:
+1. **Check the Reading with a flagged word.** Get Started → Desk → Scan Notes → Try the
+   Sample Page → wait for the reading to finish (`sleep 5`, screenshot, repeat) → Check the
+   Reading. The photo is on top, the transcript below and a card about a flagged word at
+   the bottom.
+2. **The new study set's page.** Finish the check (Keep the Rest as Read, or settle each
+   flag), let the set be made, then open the set's page (in Library if needed): its title,
+   its counts and its Flashcards / Quiz buttons.
+3. **A flashcard showing its answer.** Flashcards → tap the card to flip it.
+4. **A quiz question answered right, with its Why card.** Quiz → pick the right answer
+   (if you miss, go on to the next question and try again) → Check Answer. The quiz
+   scrolls to the Why card on its own: wait, then capture.
+5. **The Sample room's home.** Rooms tab → the Sample room.
+6. **The Sample room's standings board.** From the Sample room, its standings (the board
+   of points).
+Budget: up to 60 actions. Your report lists, for each of the six, the screenshot number
+that is the best take (or "not reached" and why). Don't report bugs unless one blocks a
+screenshot.
 
 ## Final report
 Write both files with the Write tool (writing through the shell is blocked).
