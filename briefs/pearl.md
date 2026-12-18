@@ -52,6 +52,11 @@ Things that are not bugs of the app on this Simulator:
    scroll to the very end. Report any text, card or button that is hidden under the tab
    bar or the home bar, or that you can't scroll far enough to read or tap. Say which
    tab and screen, and what is covered.
+   On iOS 26 the tab bar floats over the page as glass and may shrink while you scroll.
+   Content passing under it while you scroll is by design. What must hold is the end:
+   once a page is scrolled as far as it goes, its last line, card or button must sit
+   fully above the tab bar, readable and tappable. Note your device's iOS version
+   (the first line of your report) so findings can be compared.
 4. Layout on THIS device: cut text, buttons hidden by the keyboard, notch or home bar,
    large text sizes, dark mode contrast.
 5. Studying: flip and swipe flashcards, answer quiz questions, look at the results screen.
