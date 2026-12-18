@@ -558,5 +558,22 @@
       "text_size": "accessibility-medium",
       "theme": "dark"
     }
+  },
+  {
+    "id": "store",
+    "platform": "ios",
+    "profile": "Takes Pearl's App Store screenshots. Not a tester in this run: no bug hunting, no settings changes.",
+    "goal": "Capture six App Store screenshots in light mode, in this order: (1) Check the Reading with a flagged word showing, (2) the new study set's page, (3) a flashcard showing its answer, (4) a quiz question answered right, after Check Answer, with the Why card showing, (5) the Sample room's home, (6) the Sample room's standings board. Follow the 'store' section of the brief.",
+    "locale": "en-US",
+    "geo": [
+      37.7749,
+      -122.4194
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   }
 ]
