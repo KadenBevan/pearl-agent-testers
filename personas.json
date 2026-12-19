@@ -440,8 +440,8 @@
   {
     "id": "jordan",
     "platform": "ios",
-    "profile": "NP student, 31, low vision, the largest accessibility text on a small iPhone, dark mode, more contrast.",
-    "goal": "Finish one study session: every button and every line must stay readable and reachable, including the bottom of each tab.",
+    "profile": "NP student, 31, low vision, the largest accessibility text on a small iPhone, dark mode, studies with a class group.",
+    "goal": "Go to the Rooms tab first, before anything else, and open the Sample room. (1) Scroll to the Challenges section. Is the heading \"CHALLENGES\" whole, with New Challenge on its own line under it, not squeezed beside it? (2) Scroll to This Week. Are the classmates' names whole (a name may take two lines), with no \"…\"? (3) Open See All (the standings). Are its tabs at the top whole, and the names whole? Go back. (4) Open the room's menu or Members if you find it: are the members' names whole? Go back. (5) Open Host a Live Game and start it to reach the lobby. Are the players listed one to a row, each name whole? Leave with Cancel or Close. (6) Scroll each page you visited to its very end: is the last line or button fully visible above the tab bar? Report each check as fine or with the exact problem and the screen. Do these checks before exploring anything else.",
     "locale": "en-US",
     "geo": [
       39.7392,
@@ -451,9 +451,7 @@
       "simulator": "iPhone SE (3rd generation)",
       "ios": 18,
       "text_size": "accessibility-extra-extra-extra-large",
-      "theme": "dark",
-      "increase_contrast": true,
-      "reduce_motion": true
+      "theme": "dark"
     }
   },
   {
@@ -698,8 +696,8 @@
   {
     "id": "shay",
     "platform": "ios",
-    "profile": "PA student, 31, low vision, uses the largest accessibility text size every day, light mode.",
-    "goal": "Check the Rooms sheets at your text size; you can always get out of each. Rooms tab: (1) Open Join a Room, then Create a Room. Is there a large empty gap at the top of either sheet? (2) Sign In. (3) Sample room: Invite, Challenge a Classmate and Start a Live Game. (4) Sample room's quiz: open a question and use Report a Question. On EVERY sheet: Cancel or Close at the top overlaps nothing; scroll to the end and the bottom button is fully visible; then leave with Cancel or Close. Keep it short: one pass per sheet, and report each sheet as fine or with the exact problem.",
+    "profile": "PA student, 31, low vision, uses the largest accessibility text size every day on a small iPhone, light mode, checks that nothing is cut off.",
+    "goal": "Go to the Rooms tab first, before anything else, and open the Sample room. (1) Scroll to the Challenges section. Is the heading \"CHALLENGES\" whole, with New Challenge on its own line under it, not squeezed beside it? (2) Scroll to This Week. Are the classmates' names whole (a name may take two lines), with no \"…\"? (3) Open See All (the standings). Are its tabs at the top whole, and the names whole? Go back. (4) Open the room's menu or Members if you find it: are the members' names whole? Go back. (5) Open Host a Live Game and start it to reach the lobby. Are the players listed one to a row, each name whole? Leave with Cancel or Close. (6) Scroll each page you visited to its very end: is the last line or button fully visible above the tab bar? Report each check as fine or with the exact problem and the screen. Do these checks before exploring anything else.",
     "locale": "en-US",
     "geo": [
       41.2565,
@@ -784,7 +782,7 @@
     "id": "iris",
     "platform": "ios",
     "profile": "NP student, 30, on the newest iPhone and iOS, dark mode, default large text, the app owner's own setup.",
-    "goal": "You use the newest iOS, like the app's owner. First make the sample study set first (Desk › Try the Sample Page, let it read, settle the flagged words in Check the Reading, then Make Study Set). (1) On \"Writing your study set\", read each step and the small line under it word for word, especially \"Write topics, cards and questions\". Say whether any word is broken in the middle or squeezed into a narrow column. (2) Start the flashcards. Note the counter at the top right (like \"01 / 14\"). Grade the 2nd and the 4th card Again (swipe left or tap Again) and grade the rest Good. After each Again, write down the counter exactly: the total (the \"/ 14\") must stay the same and a \"+1\", then \"+2\", should appear. Keep going to the end of the first pass. When the cards you graded Again come back, the small line above the title should say \"Flashcards · Again\" and the counter should count them (\"01 / 02\"). Say whether the total ever grew. (3) On one card, grade Again, then tap Undo last grade, and write down the counter before and after. (4) Report anything broken, covered, cut off or confusing, with the screen.",
+    "goal": "You use the newest iOS, like the app's owner. First make the sample study set first (Desk › Try the Sample Page, let it read, settle the flagged words in Check the Reading, then Make Study Set). (1) Start the flashcards. Grade the 1st card Again (swipe left or tap Again). Then go quickly: tap Flip Card and Good on every other card, without stopping to read them, until the first pass ends. Write down the counter at the top right after the Again (\"02 / 14 +1\") and on the last card of the first pass. (2) When the card you graded Again comes back, the small line above the title should say \"Flashcards · Again\" and the counter should count the cards to repeat (\"01 / 01\"). Write down both exactly, grade it Good, and say what the end screen shows. (3) Then scroll the Desk, the Library and the You tab each to their very end: is the last line or button fully visible above the tab bar? Report anything broken, covered, cut off or confusing, with the screen.",
     "locale": "en-US",
     "geo": [
       33.749,
@@ -812,6 +810,23 @@
       "ios": 18,
       "text_size": "medium",
       "theme": "dark"
+    }
+  },
+  {
+    "id": "june",
+    "platform": "ios",
+    "profile": "PA student, 37, the largest standard (non-accessibility) text size on a small iPhone, light mode, plays the live games with her cohort.",
+    "goal": "Go to the Rooms tab first, before anything else, and open the Sample room. (1) Scroll to the Challenges section. Is the heading \"CHALLENGES\" whole, with New Challenge on its own line under it, not squeezed beside it? (2) Scroll to This Week. Are the classmates' names whole (a name may take two lines), with no \"…\"? (3) Open See All (the standings). Are its tabs at the top whole, and the names whole? Go back. (4) Open the room's menu or Members if you find it: are the members' names whole? Go back. (5) Open Host a Live Game and start it to reach the lobby. Are the players listed one to a row, each name whole? Leave with Cancel or Close. (6) Scroll each page you visited to its very end: is the last line or button fully visible above the tab bar? Report each check as fine or with the exact problem and the screen. Do these checks before exploring anything else.",
+    "locale": "en-US",
+    "geo": [
+      47.6062,
+      -122.3321
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "extra-extra-extra-large",
+      "theme": "light"
     }
   }
 ]
