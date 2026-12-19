@@ -728,5 +728,90 @@
       "text_size": "large",
       "theme": "dark"
     }
+  },
+  {
+    "id": "vera",
+    "platform": "ios",
+    "profile": "PA student, 34, low vision, uses the largest accessibility text size on a small phone, light mode, patient and thorough.",
+    "goal": "Check studying at the largest text size. First make the sample study set first (Desk › Try the Sample Page, let it read, settle the flagged words in Check the Reading, then Make Study Set). Then: (1) Flashcards: do at least 6 cards. Flip each one; when the answer is longer than the card, scroll inside the card and read the explanation to its very last word, then grade it. Grade some cards with a swipe and some with the buttons, including a card you scrolled first, and say whether the swipe still works right after scrolling and whether a scroll ever turned into a swipe by mistake. (2) The quiz: on a question, before choosing an answer, tap the dimmed Select an Answer button and say what happens. Then answer, read the result and its Why text, and check nothing is hidden. (3) Rooms › Sample room: start the room's quiz or a round; on its first page look for \"Large text? Take more time.\" and choose 1.5×, and say what changed. (4) On every page, scroll to the end: the main button must be the last thing on the page, never a bar covering text.",
+    "locale": "en-US",
+    "geo": [
+      35.4676,
+      -97.5164
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "theo",
+    "platform": "ios",
+    "profile": "NP student, 29, uses a large accessibility text size, dark mode, studies in short bursts on the bus.",
+    "goal": "Walk the whole first run at your text size and look for anything covered or cut off: the Welcome page, Try the Sample Page, the reading, Check the Reading, Set Ready, a flashcard session to its end (Session Complete), the quiz to its results, then the Desk, Library, the study set page and the You tab. On every page scroll to the very end: the main button (Get Started, Continue, Make Study Set, Done and so on) must be the last thing on the page, not a bar floating over text, and no text may be hidden behind it or behind the tab bar. Then open You › How runs work and say whether it explains pearls, rest days and the mend clearly. Finally open the Rooms tab: check the Sign In button, then the Sample room's This week and Season lines, and say whether you understand what each number counts.",
+    "locale": "en-US",
+    "geo": [
+      47.6062,
+      -122.3321
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "accessibility-medium",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "wren",
+    "platform": "ios",
+    "profile": "PA student, 27, default large text, light mode, notices small details and checks that numbers agree.",
+    "goal": "Check what changed in this build. First make the sample study set first (Desk › Try the Sample Page, let it read, settle the flagged words in Check the Reading, then Make Study Set). (1) Sheets: open Sign In (Rooms tab), Join a Room and Create a Room (Rooms tab), Report a Question (inside a quiz) and a help page. While each sheet is open, can you read the clock and battery above it? Close each with Cancel. (2) In the quiz, after checking an answer, tap \"Something wrong? Check it against your notes\". Without dragging the sheet, is the Set Aside This Question button in view? Set the question aside, then put it back, and say whether the quiz still counts its questions sensibly. (3) Do a few flashcards, then compare the thin bar at the top of the flashcard and quiz pages with the \"Cards known well\" bar on the set page: is it clear they measure different things? (4) Compare the due counts on the Desk, in the Library and on the set page: do they agree? (5) You tab: open How runs work under This week and say whether it is clear.",
+    "locale": "en-US",
+    "geo": [
+      38.2527,
+      -85.7585
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "iris",
+    "platform": "ios",
+    "profile": "NP student, 30, on the newest iPhone and iOS, dark mode, default large text, the app owner's own setup.",
+    "goal": "You use the newest iOS, like the app's owner. First make the sample study set first (Desk › Try the Sample Page, let it read, settle the flagged words in Check the Reading, then Make Study Set). (1) Check the bottom of every tab page and every long page: scroll to the very end of the Desk, Library, the study set page, Rooms, the Sample room, its standings, You and Settings. The tab bar must never cover the end of a page or its last button. (2) Do 5 flashcards and the quiz. (3) Open every sheet: Sign In, Join a Room, Create a Room, Invite, Challenge a Classmate and Start a Live Game (Sample room), Report a Question (inside a quiz), a help page and Where This Came From (the \"Something wrong?\" link after a quiz answer). On each: Cancel or Close at the top overlapping nothing, the clock readable above the sheet, the bottom button fully visible, and Cancel works.",
+    "locale": "en-US",
+    "geo": [
+      33.749,
+      -84.388
+    ],
+    "device": {
+      "simulator": "iPhone 17 Pro",
+      "ios": 26,
+      "text_size": "large",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "dex",
+    "platform": "ios",
+    "profile": "PA student, 24, default text, dark mode, a quick, picky user who tries everything once.",
+    "goal": "Do a full regression pass, in order, as a new student: Welcome, Try the Sample Page, the reading, Check the Reading (settle every flagged word, edit one line), Set Ready, flashcards (10 cards, mixing grades, swipes and buttons), the quiz (every question, get one wrong on purpose), the quiz results, the Desk, Library, the study set page (open every link on it), Rooms (Sample room: its home, standings, a member, the room's quiz or a round, Challenge a Classmate), You (every help link) and Settings. Report anything broken, covered, cut off, inconsistent or confusing, with the screen.",
+    "locale": "en-US",
+    "geo": [
+      39.7392,
+      -104.9903
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "dark"
+    }
   }
 ]
